@@ -144,4 +144,5 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 
 ## 许可证
 
-本工具为开源软件，可自由使用和修改。
+
+MIT，各位随意。
